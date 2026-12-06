@@ -1,6 +1,8 @@
 # Pip and the Clockwork Lighthouse
 
 [![make.fun](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/Ryanefri10/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/Ryanefri10/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
 
 A point-and-click adventure for the make.fun bounty
 [Make the best point and click game](https://make.fun/bounty/best-point-and-click-game-20261206-2000).
